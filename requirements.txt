@@ -1,0 +1,5 @@
+Flask
+pennylane
+numpy
+gunicorn
+flask-cors
